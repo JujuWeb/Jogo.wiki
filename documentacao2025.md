@@ -1,7 +1,7 @@
 # Documentação do Projeto: Caos IFinito em Python com Pygame
 ## 1. Visão Geral
 **Tecnologia Utilizada:** Python + Pygame                                                     
-**Descrição:** Implementação de um jogo escolar e divertido utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
+**Descrição:** Implementação de um jogo escolar, divertido e misterioso utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
 **Objetivo:** Criar uma versão funcional e modular do Tetris com recursos básicos (controle de peças, pontuação, níveis) e extensível para futuras melhorias.
 
 ## 2. Descrição prévia do Projeto
