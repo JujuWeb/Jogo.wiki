@@ -6,11 +6,16 @@
 
 ## 2. Descrição prévia do Projeto
 ### O que é Caos IFinito?
-Tetris é um jogo de quebra-cabeça eletrônico criado em 1984 pelo programador russo Alexey Pajitnov. O objetivo é organizar peças geométricas (chamadas tetrominós) que caem aleatoriamente em uma grade retangular, formando linhas completas para ganhar pontos.               
+IFinitos Desafios é um jogo de desafios em um ambiente escolar criado em 2025 pelos alunos de técnico de informática. O objetivo é organizar peças geométricas (chamadas tetrominós) que caem aleatoriamente em uma grade retangular, formando linhas completas para ganhar pontos.               
 
-**Curiosidade**
+**Curiosidade:**
 
-### 
+### 2.1 Funcionalidades Principais
+ * **Motor do Jogo:**
+
+* **Interface Gráfica:**
+
+* **Extras:**
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
 
