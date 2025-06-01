@@ -4,6 +4,8 @@
 **Descrição:** Implementação de um jogo de plataforma utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
 **Objetivo:** Criar um jogo funcional e modular com recursos básicos (controle de peças, desafios, níveis) e extensível para futuras melhorias.
 
+***
+
 ## 2. Descrição prévia do Projeto
 ### O que é Caos IFinito?
 Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Instituto Federal do Rio Grande do Norte, o qual está enfrentando sua maior crise. Um renomado professor do curso de Informática, conhecido por sua genialidade e dedicação, sofreu um colapso emocional após um código malsucedido em seu laboratório. Desde então, sua sanidade foi comprometida e passou a interferir no funcionamento do sistema, corrompendo acessos digitais e espalhando obstáculos físicos por todo o campus. Como consequência, o IFRN mergulhou no caos: aulas foram interrompidas, servidores pararam de funcionar e o ambiente escolar tornou-se instável. Em meio a todo esse caos que parece ser para sempre, existem três alunos veteranos do curso de Informática que estão em pontos estratégicos do mapa na esperança de um herói aparecer, eles explicarão a situação e fornecerão dicas cruciais para superar as dificuldades e entender melhor o que levou o professor àquele estado. Cabe agora ao protagonista, um estudante comum, porém destemido, embarcar nessa jornada de caos pelos diversos setores do instituto com o objetivo de restaurá-lo. Esse jogo foi criado em 2025 pelos alunos do IFRN no Campus Caicó, turma 2024 (2V), Isaac da Costa, Mateus Felipe e Valessia Juliany. 
@@ -12,22 +14,24 @@ Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Insti
 
 ### 2.1 Funcionalidades Principais
  * **Motor do Jogo:**   
-    - Geração estimada de peças (Tetrominós).
-    - Movimentação (esquerda, direita, rotação, queda rápida).
-    - Detecção de colisões e linhas completas.
-    - Sistema de pontuação e aumento de dificuldade por nível.
+    - Geração estimada de NPCs (Godot, Python, JS, e Java).
+    - Movimentação (esquerda, direita, pulo, ataque).
+    - Detecção de colisões.
+    - Sistema de chances (4 vidas) e aumento de dificuldade por desafio.
 
 * **Interface Gráfica:**   
     - Renderização do grid (10x20) e peças.
-    - Exibição de pontuação, próximo bloco e nível.
+    - Exibição de pontuação e, próximo bloco.
     - Telas de início/pausa/game over.
 
 * **Extras:**   
-    - Efeitos sonoros (linha completada, game over).
+    - Efeitos sonoros (desafio cumprido, perca de vida, game over, ataque).
     - Persistência de pontuação alta (arquivo JSON ou SQLite).
 
 ### 2.2 Arquitetura do Código
-jogo.if/
+```
+jogo.if/                                                                                                                                                     
+├── main.py               # Ponto de entrada do jogo
 ├── game.py               # Loop principal e controle geral
 ├── level.py              # Carregamento e gerenciamento das fases
 ├── player.py             # Lógica do jogador (movimento, física, colisões)
@@ -49,18 +53,9 @@ jogo.if/
     ├── images/           # Sprites e tilesets
     ├── sounds/           # Sons e músicas
     └── levels/           # Mapas e arquivos de fases
+```
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
-
-Cronograma de Desenvolvimento do Jogo (até outubro)
-Maio (4 semanas)
-Semana 1-3: Estudo de POO e lógica de programação
-Semana 4: Planejamento do jogo e definição de objetivos
-
-Junho (4 semanas)
-Semana 1: Implementação de comandos básicos (movimentação, ações, etc.)
-Semana 2-4: Desenvolvimento da Fase 1
-
 Julho (4 semanas)
 Semana 1-2: Desenvolvimento da Fase 2
 Semana 3-4: Desenvolvimento da Fase 3
@@ -78,7 +73,11 @@ Semana 1: Finalização e entrega do projeto
 
 
 ### Etapa 1: Protótipo Básico (Semana 1-2)
-
+* Configuração do ambiente (Python 3.10+, Pygame 2.5+).
+* Estrutura inicial do projeto (módulos principais).
+* Implementação do grid e renderização básica.
+* Implementação de comandos básicos (movimentação, ação).
+* 
 
 ### Etapa 2: Lógica do Jogo (Semana 3-4)
 
