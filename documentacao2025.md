@@ -1,7 +1,7 @@
 # Documentação do Projeto: Caos IFinito em Python com Pygame
 ## 1. Visão Geral
 **Tecnologia Utilizada:** Python (3.12) + Pygame (2.6.0)                                                   
-**Descrição:** Implementação de um jogo de plataforma utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
+**Descrição:** Implementação do jogo de plataforma utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
 **Objetivo:** Criar um jogo funcional e modular com recursos básicos (controle de peças, desafios, níveis) e extensível para futuras melhorias.
 
 ***
