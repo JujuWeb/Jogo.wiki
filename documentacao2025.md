@@ -26,7 +26,7 @@ Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Insti
 
 * **Extras:**   
     - Efeitos sonoros (desafio cumprido, perca de vida, game over, ataque).
-    - Persistência de pontuação alta (arquivo JSON ou SQLite).
+    - Persistência de pontuação alta (arquivo SQLite).
 
 ### 2.2 Arquitetura do Código
 ```
@@ -56,37 +56,34 @@ jogo.if/
 ```
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
-Julho (4 semanas)
-Semana 1-2: Desenvolvimento da Fase 2
-Semana 3-4: Desenvolvimento da Fase 3
-
-Agosto (2 semanas)
-Semana 1: Implementação de comandos de voz
-Semana 2: Integração dos comandos de voz com as ações do jogo
-
-Setembro (3 semanas)
-Semana 1: Produção do Easter Egg
-Semana 2-3: Conclusão e revisão do projeto
-
-Outubro (1 semana)
-Semana 1: Finalização e entrega do projeto
-
-
 ### Etapa 1: Protótipo Básico (Semana 1-2)
 * Configuração do ambiente (Python 3.10+, Pygame 2.5+).
 * Estrutura inicial do projeto (módulos principais).
-* Implementação do grid e renderização básica.
+* Sprites dos personagens em PixelArt.
 * Implementação de comandos básicos (movimentação, ação).
-* 
+* Detecção de colisões e limites do grid.
 
 ### Etapa 2: Lógica do Jogo (Semana 3-4)
-
+* Desenvolvimento da fase 1, 2 e 3.
+* Implementação de comandos de voz.
+* Sprites dos ambientes em PixelArt.
+* Controles do jogador (teclado/configurável).
 
 ### Etapa 3: Polimento (Semana 5) 
-
+* Menu inicial e telas auxiliares (pausa/game over).
+* Produção do Easter Egg.
+* Sistema de níveis (velocidade aumenta progressivamente).
+* Efeitos sonoros.
+* Integração dos comandos de voz com as ações do jogo
 
 ### Etapa 4: Testes e Entrega Final (Semana 6)
-
+* Testes de usabilidade (feedback de jogadores).
+* Correção de bugs (ex.: ghosting de peças).
+* Documentação final (README.md + comentários no código).
 
 ## 4. Requisitos técnicos
 ### 4.1 Exemplo de dependências (requirements.txt)
+```
+pygame==2.5.2
+numpy==1.26.0  # Opcional para cálculos de matrizes
+```
