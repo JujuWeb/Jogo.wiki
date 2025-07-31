@@ -30,29 +30,10 @@ Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Insti
 
 ### 2.2 Arquitetura do Código
 ```
-jogo.if/                                                                                                                                                     
+jogo/                                                                                                                                                     
+├── background.py         # Imagem de fundo das fases
 ├── main.py               # Ponto de entrada do jogo
-├── game.py               # Loop principal e controle geral
-├── level.py              # Carregamento e gerenciamento das fases
-├── player.py             # Lógica do jogador (movimento, física, colisões)
-├── enemies/              # Inimigos e IA básica
-│   ├── _init_.py
-│   ├── enemy_base.py     # Classe base de inimigo
-│   └── slime.py          # Exemplo de inimigo específico
-├── platforms.py          # Lógica das plataformas (fixas, móveis, etc)
-├── items.py              # Itens coletáveis (moedas, vida, power-ups)
-├── physics.py            # Regras físicas (gravidade, colisão, pulo)
-├── ui/                   # Interface do usuário
-│   ├── render.py         # Renderização gráfica (sprites, HUD)
-│   ├── hud.py            # Heads-Up Display (vidas, pontuação)
-│   └── sounds.py         # Efeitos sonoros e música
-├── utils/                # Utilitários e constantes
-│   ├── config.py         # Cores, dimensões, FPS, etc
-│   └── helpers.py        # Funções auxiliares
-└── assets/               # Recursos do jogo
-    ├── images/           # Sprites e tilesets
-    ├── sounds/           # Sons e músicas
-    └── levels/           # Mapas e arquivos de fases
+├── personagem.py         # Lógica do jogador (movimento, colisões, ataque)
 ```
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
