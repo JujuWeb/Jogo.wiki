@@ -30,7 +30,8 @@ Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Insti
 
 ### 2.2 Arquitetura do Código
 ```
-jogo/                                                                                                                                                     
+jogo/      
+├── sprite                # Imagem de todos os personagens e imagens de fundo                                                                                                                                               
 ├── background.py         # Imagem de fundo das fases
 ├── main.py               # Ponto de entrada do jogo
 ├── personagem.py         # Lógica do jogador (movimento, colisões, ataque)
