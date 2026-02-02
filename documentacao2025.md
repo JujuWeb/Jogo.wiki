@@ -1,4 +1,4 @@
-# Documentação do Projeto: Caos IFinito em Python com Pygame
+# Documentação do Projeto: IF BIRD em Python com Pygame
 ## 1. Visão Geral
 **Tecnologia Utilizada:** Python (3.12) + Pygame (2.6.0)                                                   
 **Descrição:** Implementação do jogo de plataforma utilizando a biblioteca Pygame para renderização gráfica e lógica de jogo.             
@@ -7,8 +7,8 @@
 ***
 
 ## 2. Descrição prévia do Projeto
-### O que é Caos IFinito?
-Caos IFinito é um jogo de mistérios e desafios em um ambiente escolar no Instituto Federal do Rio Grande do Norte, o qual está enfrentando sua maior crise. Um antigo fliperama sofreu um colapso após entrar vírus em um PC do laboratório, ele se espalhou através da estrutura cabeada e, desde então, passou a interferir no funcionamento do sistema, corrompendo acessos digitais e o pior, soltando seus personagens de jogos para fora de si, espalhando obstáculos físicos por todo o campus. Como consequência, o IFRN mergulhou no caos: aulas foram interrompidas, servidores pararam de funcionar e o ambiente escolar tornou-se instável. Cabe agora ao protagonista, um estudante comum, porém destemido, embarcar nessa jornada de caos pelos diversos setores do instituto com o objetivo de restaurá-lo. Esse jogo foi criado em 2025 pelos alunos do IFRN no Campus Caicó, turma 2024 (2V), Isaac da Costa, Mateus Felipe e Valessia Juliany. 
+### O que é IF Bird?
+IF Bird é um jogo com gráficos simples, no qual o jogador controla um pássaro que voa, batendo as asas (na tecla de espaço) para subir e descendo pela gravidade, desviando de com aberturas estreitas. Esse jogo foi criado em 2025 pelos alunos do IFRN no Campus Caicó, turma 2024 (2V), Isaac da Costa, Mateus Felipe e Valessia Juliany. 
 
 **Curiosidade:** (easter egg)
 
